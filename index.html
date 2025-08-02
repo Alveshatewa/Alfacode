@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Alfacode</title>
+  <meta name="description" content="Agência de tecnologia angolana focada no desenvolvimento web, mobile e desktop">
+  <meta name="keywords" content="site, aplicativo, programação, computador, tráfego pago">
+
+  <link href="src/assets/img/icon.png" rel="icon">
+  <link href="src/assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <link href="src/assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="src/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="src/assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="src/assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="src/assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <link href="src/assets/css/main.css" rel="stylesheet">
+
+</head>   
+
+<body class="index-page">
+
+  <header id="header" class="header fixed-top">
+
+    <div class="topbar d-flex align-items-center">
+      <div class="container d-flex justify-content-center justify-content-md-between">
+        <div class="contact-info d-flex align-items-center">
+          <i class="bi bi-envelope d-flex align-items-center"><a href="mailto:contact@example.com" target="_blank">almohawa90@gmail.com</a></i>
+          <i class="bi bi-phone d-flex align-items-center ms-4"><a href="tel:946602461" target="_blank"><span>+244 946-602-461</span></a></i>
+        </div>
+        <div class="social-links d-none d-md-flex align-items-center">
+          <a href="https://wa.me/946602461" class="whatsap" target="_blank"><i class="bi bi-whatsapp"></i></a>
+          <a href="https://m.facebook.com/alveshatewa" class="facebook" target="_blank"><i class="bi bi-facebook"></i></a>
+          <a href="https://www.instagram.com/alveshatewa" class="instagram" target="_blank"><i class="bi bi-instagram"></i></a>
+          <a href="https://www.linkendin.com/in/alveshatewa" class="linkedin" target="_blank"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="branding d-flex align-items-cente">
+
+      <div class="container position-relative d-flex align-items-center justify-content-between">
+        <a href="index.html" class="logo d-flex align-items-center">
+          <img src="src/assets/img/logo.png" alt="">
+        </a>
+
+        <nav id="navmenu" class="navmenu">
+          <ul>
+            <li><a href="#hero" class="active">Início<br></a></li>
+            <li><a href="#about">Sobre</a></li>
+            <li><a href="#services">Serviços</a></li>
+            <li><a href="#portfolio">Projectos</a></li>
+            <li><a href="#contact">Contactos</a></li>
+          </ul>
+          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+
+      </div>
+
+    </div>
+
+  </header>
+
+  <main class="main">
+
+    <section id="hero" class="hero section accent-background">
+
+      <video autoplay muted loop playsinline class="video-bg">
+        <source src="https://media.istockphoto.com/id/2184913689/video/connection-cyberspace-technology-by-particle-lines-stream-data-neon-strips-rising-upwards.mp4?b=1&s=192_srp&k=20&c=G2hm8WkLizY-8J6BVJaMwU8-GLAXvweYL6ls8m-BIh8=" type="video/mp4">
+        Seu navegador não suporta vídeos em HTML5.
+      </video>
+
+      <div class="container position-relative" data-aos="fade-up" data-aos-delay="100">
+        <div class="row gy-5 justify-content-between">
+          <div class="col-lg-6 order-2 order-lg-1 d-flex flex-column justify-content-center">
+            <h2 id="welcome-text"></h2>
+            <p>Sua parceira de tecnologia na criação de soluções tecnológico-digitais.</p>
+            <div class="d-flex">
+              <a href="https://wa.me/946602461" class="btn-get-started">Solicitar Orçamento</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="icon-boxes position-relative" data-aos="fade-up" data-aos-delay="200">
+        <div class="container position-relative">
+          <div class="row gy-4 mt-5">
+
+            <div class="col-xl-3 col-md-6">
+              <div class="icon-box">
+                <div class="icon"><i class="bi bi-code-slash"></i></div>
+                <h4 class="title"><a href="src/pages/services/web.html" class="stretched-link">Desenvolvimento Web</a></h4>
+              </div>
+            </div>
+
+            <div class="col-xl-3 col-md-6">
+              <div class="icon-box">
+                <div class="icon"><i class="bi bi-phone"></i></div>
+                <h4 class="title"><a href="src/pages/services/mobile.html" class="stretched-link">Desenvolvimento Mobile</a></h4>
+              </div>
+            </div>
+
+            <div class="col-xl-3 col-md-6">
+              <div class="icon-box">
+                <div class="icon"><i class="bi bi-palette"></i></div>
+                <h4 class="title"><a href="src/pages/services/design.html" class="stretched-link">Design para Social Mídia</a></h4>
+              </div>
+            </div>
+
+            <div class="col-xl-3 col-md-6">
+              <div class="icon-box">
+                <div class="icon"><i class="bi bi-megaphone"></i></div>
+                <h4 class="title"><a href="src/pages/services/social.html" class="stretched-link">Gestão de Tráfego Pago</a></h4>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <section id="about" class="about section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Sobre Nós<br></h2>
+        <p>
+          Somos uma agência angolana prestadora de serviços tecnológicos focada no desenvolvimento de soluções para web, mobile, design de social mídia, gestão de tráfego pago e manutenções de computadores. Oferecemos soluções que se adaptam às necessidades e à escalabilidade do negócio de cada cliente ou empresa, com foco na dinamização e automatização de processos de forma simples e objetiva. 
+          <strong>Aqui,transformamos a sua ideia em <i>Solução Tecnológica</i></strong>.
+        </p>
+      </div>
+      
+      <div class="container">
+        <div class="row gy-4">
+      
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <h3>Inovação que impulsiona com resultados</h3>
+            <img src="src/assets/img/inovacao.jpeg" class="img-fluid rounded-4 mb-4" alt="Agência de Tecnologia em Angola">
+            <p>
+              Actuamos com foco em entregar soluções tecnológicas funcionais, modernas e acessíveis. Nosso trabalho vai além do design bonito: desenvolvemos softwares/sistemas que resolvem problemas e agregam valor real aos negócios.
+            </p>
+            <p>
+               Apaixonados por tecnologia, garantimos que cada projeto entregue seja eficiente, seguro e escalável. Trabalhamos lado a lado com nossos clientes para entender suas dores e construir ferramentas digitais sob medida.
+            </p>
+          </div>
+      
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="250">
+            <div class="content ps-0 ps-lg-5">
+              <p class="fst-italic">
+                Oferecemos serviços capazes de tornar sua presença digital mais forte, inteligente e lucrativa:
+              </p>
+              <ul>
+                <li><i class="bi bi-check-circle-fill"></i> <span><strong>Desenvolvimento Web:</strong> Sites, sistemas, portfólios, landing pages, lojas virtuais e portais responsivos e otimizados.</span></li>
+                <li><i class="bi bi-check-circle-fill"></i> <span><strong>Aplicações Mobile e Desktop:</strong> Aplicações modernos para Android, iOS e sistemas multiplataforma.</span></li>
+                <li><i class="bi bi-check-circle-fill"></i> <span><strong>Design para Social Media:</strong> Criação de logotipos, flyers, banners, panfletos e conteúdo criativo para redes sociais.</span></li>
+                <li><i class="bi bi-check-circle-fill"></i> <span><strong>Gestão de Tráfego Pago:</strong> Campanhas estratégicas no Facebook, Instagram e TikTok Ads.</span></li>
+                <li><i class="bi bi-check-circle-fill"></i> <span><strong>Manutenção e Suporte Técnico:</strong> Diagnóstico, reparação e otimização de computadores e sistemas.</span></li>
+              </ul>
+              <p>
+                Queremos ser o seu parceiro tecnológico em cada etapa do crescimento do seu negócio. Entre em contato e descubra como podemos ajudar você a inovar com inteligência!
+              </p>
+            </div>
+          </div>
+      
+        </div>
+      </div>
+      
+    </section>
+
+    <section id="clients" class="clients section">
+
+      <div class="container">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 10000,
+              "autoplay": {
+                "delay": 0
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              },
+              "breakpoints": {
+                "320": {
+                  "slidesPerView": 2,
+                  "spaceBetween": 40
+                },
+                "480": {
+                  "slidesPerView": 3,
+                  "spaceBetween": 60
+                },
+                "640": {
+                  "slidesPerView": 4,
+                  "spaceBetween": 80
+                },
+                "992": {
+                  "slidesPerView": 6,
+                  "spaceBetween": 120
+                }
+              }
+            }
+          </script>
+          <div class="swiper-wrapper align-items-center">
+            <div class="swiper-slide"><img src="src/assets/img/Techs/java.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="src/assets/img/Techs/js.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="src/assets/img/Techs/node.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="src/assets/img/Techs/php.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="src/assets/img/Techs/python.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="src/assets/img/Techs/react.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="src/assets/img/Techs/ts.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="src/assets/img/Techs/angular.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="src/assets/img/Techs/spring-boot.webp" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="src/assets/img/Techs/html.webp" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="src/assets/img/Techs/css.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="src/assets/img/Techs/git.webp" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="src/assets/img/Techs/github.webp" class="img-fluid" alt=""></div>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <section id="call-to-action" class="call-to-action section dark-background">
+
+      <div class="container">
+        <img src="src/assets/img/cta-bg.jpg" alt="">
+        <div class="content row justify-content-center" data-aos="zoom-in" data-aos-delay="100">
+          <div class="col-xl-10">
+            <div class="text-center">
+              <h3>Fale Connosco</h3>
+              <p>Vamos trabalhar juntos para a transformação da sua ideia em solução tecnológica.</p>
+              <a class="cta-btn" href="https://wa.me/946602461" target="_blank">Conversar no Whatsap</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <section id="services" class="services section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Nossos Serviços</h2>
+        <p>Confira abaixo nossos principais serviços.</p>
+      </div>
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-item  position-relative">
+              <div class="icon">
+                <i class="bi bi-globe"></i>
+              </div>
+              <h3>Desenvolvimento Web</h3>
+              <p>Criamos sites e sistemas web modernos, rápidos e responsivos, desenvolvidos com as mais recentes tecnologias, adaptando-os ao seu negócio, garantindo presença profissional e eficiente.</p>
+              <a href="src/pages/services/web.html" class="readmore stretched-link"> <i class="bi bi-eye"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="bi bi-phone"></i>
+              </div>
+              <h3>Desenvolvimento Mobile</h3>
+              <p>Desenvolvemos aplicativos móveis com foco em performance, usabilidade e design intuitivo. Criamos soluções móveis para <strong>Android e IOS</strong> garantindo que o seu aplicativo ofereça a melhor experiência e gere valor para os seus clientes.</p>
+              <a href="src/pages/services/mobile.html" class="readmore stretched-link"> <i class="bi bi-eye"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="bi bi-laptop"></i>
+              </div>
+              <h3>Desenvolvimento Desktop</h3>
+              <p>,Criamos softwares desktop ideiais para uso corporativo, comercial ou individual, garantindo desempenho estável, integração com bancos de dados de formas a atender às necessidades do seu negócio. </p>
+              <a href="src/pages/services/desktop.html" class="readmore stretched-link"> <i class="bi bi-eye"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="bi bi-palette"></i>
+              </div>
+              <h3>Design para Social Mídia</h3>
+              <p>Criamos artes profissionais para redes sociais, alinhadas à identidade visual da sua marca, produzindo criativos atrativos e estratégicos que fortaleçam a sua presença digital, aumentem no seu engajamento e ajudem a transmitir a mensagem certa para o seu público-alvo.</p>
+              <a href="src/pages/services/design.html" class="readmore stretched-link"> <i class="bi bi-eye"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="bi bi-gear"></i>
+              </div>
+              <h3>Manutenção de Computadores</h3>
+              <p>Oferecemos serviços de manutenção preventiva e correctiva em computadores. Realizamos diagnósticos, reparos, otimizações e actualizações para garantir o máximo desempenho e prologar a vida útil dos seus equipamentos.</p>
+              <a href="src/pages/services/maintenance.html" class="readmore stretched-link"> <i class="bi bi-eye"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="bi bi-megaphone"></i>
+              </div>
+              <h3>Gestão de Tráfego Pago</h3>
+              <p>Gerenciamos campanhas de tráfego pago no Facebook, Instagram e TikTok com foco em resultados. Criamos estratégias personalizadas para atrair clientes, otimizar investimentos e aumentar conversões de forma mensurável e sustentável.</p>
+              <a href="src/pages/services/social.html" class="readmore stretched-link"> <i class="bi bi-eye"></i></a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="portfolio" class="portfolio section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Portfolio</h2>
+        <p>Confira alguns projectos pessoais e comerciais desenvolvidos por nós!</p>
+      </div>
+
+      <div class="container">
+
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
+            <li data-filter="*" class="filter-active">Todos</li>
+            <li data-filter=".filter-app">Web</li>
+            <li data-filter=".filter-product">Desktop</li>
+            <li data-filter=".filter-branding">Design para Social Mídia</li>
+            <li data-filter=".filter-books">Outros</li>
+          </ul>
+
+          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <div class="portfolio-content h-100">
+                <a href="src/assets/img/portfolio/Site para M&D.png" data-gallery="portfolio-gallery-app" class="glightbox"><img src="src/assets/img/portfolio/Site para M&D.png" class="img-fluid" alt=""></a>
+                <div class="portfolio-info">
+                  <h4><a href="https://alveshatewa.github.io/HTML---CSS-Site-para-pequenas-empresas-de-fast-food" title="Ver projecto" target="_blank">Site para pequena empresa de Fast Food</a></h4>
+                  <p>Site desenvolvido para a M&D Foods e Entregas</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <div class="portfolio-content h-100">
+                <a href="src/assets/img/portfolio/Sistema de Captura de Leads.png" data-gallery="portfolio-gallery-app" class="glightbox"><img src="src/assets/img/portfolio/Sistema de Captura de Leads.png" class="img-fluid" alt=""></a>
+                <div class="portfolio-info">
+                  <h4><a href="https://sistema-de-captura-de-leads.vercel.app/" title="Ver projecto" target="_blank">Sistema de Captura de Leads (Contactos) </a></h4>
+                  <p>Sistema de Captura de Leads (Contactos de clientes) desenvolvido com o objectivo de facilitar a captura de clientes interessados em determinados produtos ou serviços oferecidos por uma determinada empresa, usando o SupaBase como banco relacional para armazenamento dos dados dos clientes e servindo também como tela de dashboard.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <div class="portfolio-content h-100">
+                <a href="src/assets/img/portfolio/Fazenda Digital.png" data-gallery="portfolio-gallery-app" class="glightbox"><img src="src/assets/img/portfolio/Fazenda Digital.png" class="img-fluid" alt=""></a>
+                <div class="portfolio-info">
+                  <h4><a href="https://alveshatewa.github.io/Vite-React-Fazenda-Digital/" title="Ver projecto" target="_blank">Fazenda Digital 1</a></h4>
+                  <p>Sistema criado com o objectivo de facilitar a intermediação de gado (Bovino, caprino, suino) na província da Huíla.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <div class="portfolio-content h-100">
+                <a href="src/assets/img/portfolio/Site para Clínica Médica.png" data-gallery="portfolio-gallery-app" class="glightbox"><img src="src/assets/img/portfolio/Site para Clínica Médica.png" class="img-fluid" alt=""></a>
+                <div class="portfolio-info">
+                  <h4><a href="https://alveshatewa.github.io/HTML-CSS---Clinica_Medica/" title="Ver projecto" target="_blank">Site para Clínica Médica</a></h4>
+                  <p>Site desenvolvido para uma Clínica Médica prestadora de serviços de tratamento dentário e muito mais.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <div class="portfolio-content h-100">
+                <a href="src/assets/img/portfolio/Site para agência de viagens.png" data-gallery="portfolio-gallery-app" class="glightbox"><img src="src/assets/img/portfolio/Site para agência de viagens.png" class="img-fluid" alt=""></a>
+                <div class="portfolio-info">
+                  <h4><a href="https://alveshatewa.github.io/HTML-CSS---Agencia_de_viagem/" title="Ver projecto" target="_blank">Site para Agência de Viagens </a></h4>
+                  <p>Site criado para uma agência de Viagens</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <div class="portfolio-content h-100">
+                <a href="src/assets/img/portfolio/Site para pousada.png" data-gallery="portfolio-gallery-app" class="glightbox"><img src="src/assets/img/portfolio/Site para pousada.png" class="img-fluid" alt=""></a>
+                <div class="portfolio-info">
+                  <h4><a href="https://alveshatewa.github.io/Pousada-Secreta/" title="Ver projecto" target="_blank">Site para Agência de Viagens </a></h4>
+                  <p>Site criado para uma Posada Secreta</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <div class="portfolio-content h-100">
+                <a href="src/assets/img/portfolio/Site LinkBio Neymar.png" data-gallery="portfolio-gallery-app" class="glightbox"><img src="src/assets/img/portfolio/Site LinkBio Neymar.png" class="img-fluid" alt=""></a>
+                <div class="portfolio-info">
+                  <h4><a href="https://alveshatewa.github.io/HTML-CSS---Link-Bio_Neymar/" title="Ver projecto" target="_blank">Link Bio do Neymar 2</a></h4>
+                  <p>Site Link Bio do Neymar.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <div class="portfolio-content h-100">
+                <a href="src/assets/img/portfolio/Sistema OS.png" data-gallery="portfolio-gallery-app" class="glightbox"><img src="src/assets/img/portfolio/Sistema OS.png" class="img-fluid" alt=""></a>
+                <div class="portfolio-info">
+                  <h4><a href="" title="Ver projecto" target="_blank">Sistema de gestão de Ordem de Serviço</a></h4>
+                  <p>Sistema desktop criado para pequenas e médias empresas poderem gerenciar melhor a ordem pela qual as actividades e serviços são executados, com recurso a banco de dados.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <div class="portfolio-content h-100">
+                <a href="src/assets/img/portfolio/Busca de Cep .png" data-gallery="portfolio-gallery-app" class="glightbox"><img src="src/assets/img/portfolio/Busca de Cep .png" class="img-fluid" alt=""></a>
+                <div class="portfolio-info">
+                  <h4><a href="" title="Ver projecto" target="_blank">Sistema de Busca de Cep</a></h4>
+                  <p>Sistema Desktop qua axilia na pesquisa de CEP, via API.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <div class="portfolio-content h-100">
+                <a href="src/assets/img/portfolio/Carometro.png" data-gallery="portfolio-gallery-app" class="glightbox"><img src="src/assets/img/portfolio/Carometro.png" class="img-fluid" alt=""></a>
+                <div class="portfolio-info">
+                  <h4><a href="" title="Ver projecto" target="_blank">Sistema de Banco de Dados - Carômetro</a></h4>
+                  <p>Sistema de auxílio académico para cadastro e gerenciamento de alunos/estudantes, com recurso a banco de dados.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <div class="portfolio-content h-100">
+                <a href="src/assets/img/portfolio/2 Edição da Formação em Avicultura.png" data-gallery="portfolio-gallery-app" class="glightbox"><img src="src/assets/img/portfolio/2 Edição da Formação em Avicultura.png" class="img-fluid" alt=""></a>
+                <div class="portfolio-info">
+                  <h4><a href=""> Flyer para Formação em Avicultura.</a></h4>
+                  <p>Flyer criado para a 2ª edição da formação em Avicultura Realiada pela F.S MultiMix - Agro, no âmbito do PAFTDA.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <div class="portfolio-content h-100">
+                <a href="src/assets/img/portfolio/Flyer Radio1.png" data-gallery="portfolio-gallery-app" class="glightbox"><img src="src/assets/img/portfolio/Flyer Radio1.png" class="img-fluid" alt=""></a>
+                <div class="portfolio-info">
+                  <h4><a href=""> Flyer para entrevista Radiofónica</a></h4>
+                  <p>Flyer para entrevista radiofónica realizada na Rádio Maranata, tendo como convidado o Analista e Gestor de Riscos - Bentigildo de Oliveira.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <div class="portfolio-content h-100">
+                <a href="src/assets/img/portfolio/Flyer.png" data-gallery="portfolio-gallery-app" class="glightbox"><img src="src/assets/img/portfolio/Flyer.png" class="img-fluid" alt=""></a>
+                <div class="portfolio-info">
+                  <h4><a href="">Flyer para Divulgação de serviços</a></h4>
+                  <p>Arte criada para uma empresa transportadora de imóveis a nível de Luanda - Angola.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <div class="portfolio-content h-100">
+                <a href="src/assets/img/portfolio/banner.png" data-gallery="portfolio-gallery-app" class="glightbox"><img src="src/assets/img/portfolio/banner.png" class="img-fluid" alt=""></a>
+                <div class="portfolio-info">
+                  <h4><a href="" >Flyer para Divulgação de serviços</a></h4>
+                  <p>Arte criada para o Analista e Gestor de Riscos - Bentigildo de Oliveira.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <div class="portfolio-content h-100">
+                <a href="src/assets/img/portfolio/Formação1.png" data-gallery="portfolio-gallery-app" class="glightbox"><img src="src/assets/img/portfolio/Formação1.png" class="img-fluid" alt=""></a>
+                <div class="portfolio-info">
+                  <h4><a href="">Flyer para Formação em Avicultura</a></h4>
+                  <p>Flyer criado para a 1ª edição da formação em Avicultura Realiada pela F.S MultiMix - Agro, no âmbito do PAFTDA.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <div class="portfolio-content h-100">
+                <a href="src/assets/img/portfolio/Criativo de Publicação de Serviço - Nunc.png" data-gallery="portfolio-gallery-app" class="glightbox"><img src="src/assets/img/portfolio/Criativo de Publicação de Serviço - Nunc.png" class="img-fluid" alt=""></a>
+                <div class="portfolio-info">
+                  <h4><a href="">Flyer para Prestação de Serviços</a></h4>
+                  <p>Flyer criado para uma empresa de Tecnologia angolana.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="faq" class="faq section">
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="content px-xl-5">
+              <h3><span>Perguntas feitas </span><strong>Frequentemente</strong></h3>
+              <p>
+                Confira algumas perguntas que surgiram como dúvida para alguns clientes.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-8" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="faq-container">
+              <div class="faq-item faq-active">
+                <h3><span class="num">1.</span> <span> Qual é o prazo médio de entrega de um site ou aplicativo?</span></h3>
+                <div class="faq-content">
+                  <p>
+                    O prazo vai de acordo a complexidade do projecto. Sites institucionais simples podem ser entregues em poucas semanas, enquanto que sistemas e aplicativos mais robustos podem levar de 1 a 3 meses, tempo médio estimado para a sua entrega.
+                  </p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div>
+
+              <div class="faq-item">
+                <h3><span class="num">2.</span> <span>Vocês oferecem manutenção contínua após a entrega do projecto?</span></h3>
+                <div class="faq-content">
+                  <p>
+                    Sim. Além da entrega do projecto final, oferecemos planos de manutenção e suporte contínuo, incluindo correções, atualizações e melhorias para manter seu site, aplicativo ou sistema sempre em bom funcionamento.
+                   
+                  </p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div>
+
+              <div class="faq-item">
+                <h3><span class="num">3.</span> <span>Vocês oferecem pacotes mensais de serviços?</span></h3>
+                <div class="faq-content">
+                  <p>
+                    Sim. Oferecemos pacotes de manutenção, design para redes sociais e gestão de tráfego pago em formato mensal, permitindo que empresas e clientes mantenham sempre uma presença digital activa e constante sem preocupações.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div>
+
+              <div class="faq-item">
+                <h3><span class="num">4.</span> <span>Como funciona a gestão de tráfego pago?</span></h3>
+                <div class="faq-content">
+                  <p>
+                    Fazemos um diagnóstico inicial para entender o seu real objectivo e seu público-alvo, criamos campanhas personalizadas no Facebook, Instagram e TikTok e, acompanhamos continuamente a veiculação dos anúncios para otimizar resultados e maximizar o retorno sobre o investimento feito.
+                  </p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div>
+
+              <div class="faq-item">
+                <h3><span class="num">5.</span> <span>A gestão de tráfego pago exige um investimento mínimo?</span></h3>
+                <div class="faq-content">
+                  <p>
+                    Sim, recomendamos um investimento mínimo para que as campanhas alcancem resultados satisfatórios. Esse valor mínimo pode variar conforme o segmento de público e objectivos de cada campanha.
+                  </p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div>
+
+              <div class="faq-item">
+                <h3><span class="num">6.</span> <span>É possível integrar sistemas web, mobile e desktop?</span></h3>
+                <div class="faq-content">
+                  <p>
+                    Sim. Desenvolvemos soluções integradas para que suas aplicações se comuniquem garantindo sincronia dos dados e experiência unificada entre diversas plataformas.
+                  </p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div>
+
+              <div class="faq-item">
+                <h3><span class="num">7.</span> <span>A manutenção de computadores inclui atendimento remoto?</span></h3>
+                <div class="faq-content">
+                  <p>
+                    Sim. Dependendo da situação, podemos realizar manutenção preventiva e correctiva de forma remota, incluindo limpeza de vírus, otimização de desempenho e configuração de softwares, além de atendimento presencial para casos acima não mencionados.
+                  </p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="contact" class="contact section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contactos</h2>
+        <p>Converse connosco enviando-nos uma mensagem!</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gx-lg-0 gy-4">
+
+          <div class="col-lg-4">
+            <div class="info-container d-flex flex-column align-items-center justify-content-center">
+              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
+                <i class="bi bi-geo-alt flex-shrink-0"></i>
+                <div>
+                  <h3>Localização</h3>
+                  <p>Huíla - Lubango </p>
+                </div>
+              </div>
+
+              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
+                <i class="bi bi-telephone flex-shrink-0"></i>
+                <div>
+                  <h3> Contacto</h3>
+                  <p>(+244) 946602461</p>
+                </div>
+              </div>
+
+              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+                <i class="bi bi-envelope flex-shrink-0"></i>
+                <div>
+                  <h3>Email</h3>
+                  <p>almohawa90@gmail.com</p>
+                </div>
+              </div>
+
+              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="500">
+                <i class="bi bi-clock flex-shrink-0"></i>
+                <div>
+                  <h3>Horário de Trabalho:</h3>
+                  <p>Segunda-Sábado: 08:00h - 22:00h</p>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="col-lg-8">
+            <form action="src/forms/contact.php" method="post" class="php-email-form" data-aos="fade" data-aos-delay="100">
+              <div class="row gy-4">
+
+                <div class="col-md-6">
+                  <input type="text" name="name" class="form-control" placeholder="Seu nome" required="">
+                </div>
+
+                <div class="col-md-6 ">
+                  <input type="email" class="form-control" name="email" placeholder="Seu Email" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <input type="text" class="form-control" name="subject" placeholder="Assunto" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <textarea class="form-control" name="message" rows="8" placeholder="Mensagem" required=""></textarea>
+                </div>
+
+                <div class="col-md-12 text-center">
+                  <div class="loading">Carregando</div>
+                  <div class="error-message"></div>
+                  <div class="sent-message">A sua mensagem foi enviada com sucesso!</div>
+
+                  <button type="submit">Enviar Mensagem</button>
+                </div>
+
+              </div>
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer id="footer" class="footer accent-background">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-5 col-md-12 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <img src="src/assets/img/logo.png" alt="logo">
+          </a>
+          <p>Siga-nos nas nossa redes sociais para estar a par de todas as novidades.</p>
+          <div class="social-links d-flex mt-4">
+            <a href="https://wa.me/946602461"><i class="bi bi-whatsapp"></i></a>
+            <a href="https://m.facebook.com/alveshatewa"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/alveshatewa"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/alveshatewa"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-6 footer-links">
+          <h4>Links Rápidos</h4>
+          <ul>
+            <li><a href="#">Início</a></li>
+            <li><a href="#about">Sobre Nós</a></li>
+            <li><a href="#services">Serviços</a></li>
+            <li><a href="#portfolio">Projectos</a></li>
+            <li><a href="#contact">Contactos</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-6 footer-links">
+          <h4>Nossos Serviços</h4>
+          <ul>
+            <li><a href="src/pages/services/web.html">Desenvolvimento Web</a></li>
+            <li><a href="src/pages/services/mobile.html">Desenvolvimento Mobile</a></li>
+            <li><a href="src/pages/services/social.html">Gestão de Tráfego pago</a></li>
+            <li><a href="src/pages/services/design.html">Design de Social Mídia</a></li>
+            <li><a href="src/pages/services/maintenance.html">Manutenção de Computadores</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-12 footer-contact text-center text-md-start">
+          <h4>Contacte-nos</h4>
+          <p>Huíla - Lubango</p>
+          <p class="mt-4"><strong>Telefone:</strong> <span>(+244) 946602461</span></p>
+          <p><strong>Email:</strong> <span>almohawa90@gmail.com</span></p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">Alfacode</strong> <span>Todos os Direitos Reservados</span></p>
+    </div>
+
+  </footer>
+
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <div id="preloader"></div>
+
+  <script src="src/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="src/assets/vendor/php-email-form/validate.js"></script>
+  <script src="src/assets/vendor/aos/aos.js"></script>
+  <script src="src/assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="src/assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="src/assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="src/assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="src/assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+  <script src="src/assets/js/main.js"></script>
+  <script src="src/assets/js/typeWriter.js"></script>
+
+</body>
+
+</html>
